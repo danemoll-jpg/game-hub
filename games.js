@@ -234,4 +234,15 @@ export const GAMES = [
     accent: '#e8b04a',
     download: true,
   },
+  {
+    id: 'seven-the-observer',
+    name: '7: The Observer',
+    tagline: 'A monochrome sci-fi adventure: 7 and her telepathic cat Panther ride a hover bike across the Moon, Venus, Europa, Mars and beyond, recovering ancient crystals from lost civilizations. It keeps itself up to date.',
+    icon: '🪐',
+    image: 'icons/seven.png',
+    url: 'https://github.com/danemoll-jpg/seven-releases/releases/download/starter-1000/Seven-Starter-0.10.0.zip',
+    tags: ['PC only', 'Steam Deck', 'download'],
+    accent: '#c9c9c9',
+    download: true,
+  },
 ];
