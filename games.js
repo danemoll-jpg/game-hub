@@ -245,4 +245,15 @@ export const GAMES = [
     accent: '#c9c9c9',
     download: true,
   },
+  {
+    id: 'human-error',
+    name: 'Human Error',
+    tagline: "Wake up at home in Chastain Glen, seven years after the machines took over, and step outside in first person. Early version; it keeps itself up to date.",
+    icon: '🤖',
+    image: 'icons/HumanError.png',
+    url: 'https://github.com/danemoll-jpg/humanerror-releases/releases/latest',
+    tags: ['PC only', 'Steam Deck', 'download'],
+    accent: '#46e0f0',
+    download: true,
+  },
 ];
